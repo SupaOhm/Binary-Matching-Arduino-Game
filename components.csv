@@ -1,0 +1,11 @@
+﻿Name,Quantity,Component
+"U1",1," Arduino Uno R3"
+"Sstart, Sreset",2," Pushbutton"
+"KEYPAD1",1," Keypad 4x4"
+"Rpot1",1,"250 kΩ Potentiometer"
+"D1, D2, D3, D4",4,"White LED"
+"D5",1,"Red LED"
+"D6",1,"Green LED"
+"PIEZO1",1," Piezo"
+"R5, R6, R7, R8, R9, R10, R12, R13",8,"330 Ω Resistor"
+"R11",1,"1 kΩ Resistor"
